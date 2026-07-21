@@ -5,7 +5,7 @@ import pickle
 
 st.set_page_config(page_title="Property Price Predictor")
 
-st.title("Page 2")
+st.title("Dataset Showcasing⬇️")
 
 # Load data and pipeline
 with open("df.pkl", "rb") as file:
